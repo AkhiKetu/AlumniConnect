@@ -1,1 +1,64 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin dashboard | AlumniConnect</title><link rel="stylesheet" href="../css/variables.css"><link rel="stylesheet" href="../css/global.css"><link rel="stylesheet" href="../css/components.css"></head><body data-guard="admin"><header class="site-header"><a class="brand" href="../index.html"><span class="brand-mark">A</span> AlumniConnect</a><nav><a href="dashboard.html" aria-current="page">Dashboard</a><button class="link-button" data-logout>Log out</button></nav></header><main class="dashboard"><p class="eyebrow">ADMIN SPACE</p><h1>Welcome, <span data-user-name>friend</span>.</h1><p class="lead">A healthy community starts with good connections.</p><section class="dash-card"><span class="dash-icon">◎</span><div><h2>Your community at a glance.</h2><p>This frontend demo is ready for future tools to help you support students and alumni.</p><a class="text-link" href="../contact.html">Contact the team →</a></div></section></main><footer class="site-footer"><a class="brand" href="../index.html"><span class="brand-mark">A</span> AlumniConnect</a><div><a href="../about.html">About</a><a href="../contact.html">Contact</a><span>© 2026 AlumniConnect</span></div></footer><script src="../js/core/storage.js"></script><script src="../js/core/auth.js"></script><script src="../js/core/app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin dashboard | AlumniConnect</title>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+  </head>
+  <body data-guard="admin">
+    <header class="site-header">
+      <a class="brand" href="../index.html"><span class="brand-mark">A</span> AlumniConnect</a>
+      <span class="dashboard-role">Admin space</span>
+    </header>
+    <main class="dashboard-shell">
+      <aside class="dashboard-sidebar" aria-label="Admin navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle dashboard navigation">Dashboard menu</button>
+        <p class="sidebar-label">YOUR SPACE</p>
+        <nav>
+          <a href="dashboard.html" aria-current="page">Dashboard</a>
+          <a href="../about.html">About the community</a>
+          <a href="../contact.html">Contact</a>
+          <button class="link-button" data-logout>Log out</button>
+        </nav>
+      </aside>
+      <section class="dashboard-content">
+        <p class="eyebrow">ADMIN SPACE</p>
+        <h1>Welcome, <span data-user-name>friend</span>.</h1>
+        <p class="lead">A healthy community starts with good connections.</p>
+        <section class="dash-card">
+          <span class="dash-icon" aria-hidden="true">◎</span>
+          <div>
+            <h2>Your community at a glance.</h2>
+            <p>This frontend demo is ready for future tools to help you support students and alumni.</p>
+            <a class="text-link" href="../contact.html">Contact the team →</a>
+          </div>
+        </section>
+        <div class="dashboard-links">
+          <article class="dashboard-link-card">
+            <h2>Community purpose</h2>
+            <p>Read about the ideas behind AlumniConnect.</p>
+            <a class="text-link" href="../about.html">About the community →</a>
+          </article>
+          <article class="dashboard-link-card">
+            <h2>Contact the team</h2>
+            <p>Share a question or note with the team.</p>
+            <a class="text-link" href="../contact.html">Get in touch →</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand" href="../index.html"><span class="brand-mark">A</span> AlumniConnect</a>
+      <div>
+        <a href="../about.html">About</a><a href="../contact.html">Contact</a>
+        <span>© 2026 AlumniConnect</span>
+      </div>
+    </footer>
+    <script src="../js/core/storage.js"></script>
+    <script src="../js/core/auth.js"></script>
+    <script src="../js/core/app.js"></script>
+  </body>
+</html>
